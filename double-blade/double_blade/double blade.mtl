@@ -1,0 +1,35 @@
+# Blender 3.1.0 MTL File: 'double blade.blend'
+# www.blender.org
+
+newmtl darkmetal
+Ns 586.840332
+Ka 0.743119 0.743119 0.743119
+Kd 0.175825 0.175825 0.175825
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Bump  -bm 10.000000 ..\3D materials\metal\Metal_001_normal.png
+
+newmtl metal
+Ns 644.411194
+Ka 0.779817 0.779817 0.779817
+Kd 0.325987 0.325987 0.325987
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Bump  -bm 2.000000 ..\3D materials\metal\Metal_001_normal.png
+
+newmtl wood
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.076410 0.048624 0.013448
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Bump  -bm 10.000000 ..\3D materials\wood\wood\Wood_011_normal.jpg

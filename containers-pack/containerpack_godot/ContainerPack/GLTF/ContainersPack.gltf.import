@@ -1,0 +1,113 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://cwyqqcn5xsenu"
+path="res://.godot/imported/ContainersPack.gltf-6a3ab9ef3a60d561b575212225d13825.scn"
+
+[deps]
+
+source_file="res://Assets/ContainerPack/GLTF/ContainersPack.gltf"
+dest_files=["res://.godot/imported/ContainersPack.gltf-6a3ab9ef3a60d561b575212225d13825.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="Scene Root"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+import_script/path=""
+_subresources={
+"materials": {
+"JerryCan_Mat": {
+"use_external/enabled": true,
+"use_external/path": "res://Assets/ContainerPack/Material/01_JerryCan_Mat.tres"
+},
+"OxyTank_Mat": {
+"use_external/enabled": true,
+"use_external/path": "res://Assets/ContainerPack/Material/01_OxyTank_mat.tres"
+},
+"PropaneTank_Mat": {
+"use_external/enabled": true,
+"use_external/path": "res://Assets/ContainerPack/Material/01_PropaneTank_Mat.tres"
+},
+"WaterDrum_Mat": {
+"use_external/enabled": true,
+"use_external/path": "res://Assets/ContainerPack/Material/01_WaterDrum_Mat.tres"
+},
+"WaterJug_Mat": {
+"use_external/enabled": true,
+"use_external/path": "res://Assets/ContainerPack/Material/01_WaterJug_Mat.tres"
+},
+"WaterTank_Mat": {
+"use_external/enabled": true,
+"use_external/path": "res://Assets/ContainerPack/Material/01_WaterTank_Mat.tres"
+}
+},
+"nodes": {
+"PATH:GasJerryCan_1": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:GasJerryCan_2": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:GasJerryCan_3": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:GasPropane_1": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:OxyTank_1": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:OxyTank_2": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:OxyTank_3": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:WaterDrum_1": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:WaterDrum_2": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:WaterJug_1": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:WaterJug_2": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:WaterJug_3": {
+"generate/physics": true,
+"physics/body_type": 1
+},
+"PATH:WaterTank_1": {
+"generate/physics": true,
+"physics/body_type": 1
+}
+}
+}
+gltf/embedded_image_handling=0
